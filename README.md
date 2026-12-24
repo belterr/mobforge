@@ -115,6 +115,13 @@ The models on this page pass the check, but they have not been tried in the game
 | [Commands and rules](docs/commands.md) | `new`, `preview`, `check`, every rule and the limits |
 | [One frog, five loops](docs/frog.md) | What was wrong and what changed in each version |
 
+## Support
+
+- [Discord](https://discord.belterr.dev/): ask for help, report a fault or show what you made.
+- [belterr.dev](https://belterr.dev): the community and its other Minecraft plugins.
+
+If the check or a command fails, send the command and the text of the error.
+
 ## License
 
 You may use, change and share Mob Forge for free, but you may not sell it. The [license](LICENSE) is MIT with the Commons Clause.
