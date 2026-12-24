@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mobforge"
+version = "0.1.0"
+description = "Makes, checks and draws Minecraft creature models for BetterModel"
+readme = "README.md"
+license = "LicenseRef-MIT-Commons-Clause"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=2", "pillow>=11"]
+
+[project.scripts]
+mobforge = "mobforge.cli:main"
+
+[tool.setuptools]
+packages = ["mobforge"]
+
+[tool.setuptools.package-data]
+mobforge = ["templates/*.py"]
